@@ -1,0 +1,39 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+      - run: |
+          pip install pillow
+          python tools/icon.py
+      - run: cargo build --release
+        env:
+          RUSTFLAGS: -C target-feature=+crt-static
+      - name: Package
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo shinchiro/mpv-winbuild-cmake --pattern "mpv-dev-x86_64-2*.7z"
+          7z x (Get-Item mpv-dev-*.7z).FullName -ompv
+          mkdir dist
+          copy target/release/swiftplay.exe dist
+          copy icon.ico dist
+          copy mpv/libmpv-2.dll dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SwiftPlay-portable
+          path: dist
+      - name: Installer
+        shell: pwsh
+        run: |
+          choco install innosetup -y
+          $iscc = (Get-Item "C:/Program Files*/Inno Setup*/ISCC.exe" | Select-Object -First 1).FullName
+          & $iscc installer.iss
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SwiftPlay-Setup
+          path: SwiftPlay-Setup.exe
