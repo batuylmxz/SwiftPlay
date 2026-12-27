@@ -23,6 +23,9 @@ jobs:
           copy target/release/swiftplay.exe dist
           copy icon.ico dist
           copy mpv/libmpv-2.dll dist
+          gh release download --repo GyanD/codexffmpeg --pattern "*-essentials_build.zip"
+          7z e (Get-Item ffmpeg-*essentials_build.zip).FullName -odist ffmpeg.exe -r
+          if (!(Test-Path dist/ffmpeg.exe)) { throw "ffmpeg.exe missing" }
       - uses: actions/upload-artifact@v4
         with:
           name: SwiftPlay-portable
