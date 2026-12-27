@@ -43,7 +43,9 @@ Most video players are packed with menus you never open. SwiftPlay keeps the vid
 
 > Windows SmartScreen may warn you because the app is not code-signed. Choose **More info → Run anyway** if you trust the download.
 
-Trimming requires FFmpeg:
+
+
+Trimming requires FFmpeg; FFmpeg is included, so trimming works out of the box.
 
 ```
 winget install Gyan.FFmpeg
