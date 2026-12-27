@@ -1,7 +1,7 @@
 <div align="center">
 
 # ▶ SwiftPlay
-<img width="2688" height="1512" alt="swiftplay" src="https://github.com/user-attachments/assets/0ebc3c2f-9213-4456-ae3f-9c212112580c" />
+<img width="2688" height="1512" alt="swiftplaybanner" src="https://github.com/user-attachments/assets/9cd8b369-8cc0-4d1a-a0ae-63add621bf45" />
 
 **Lightweight. Instant. Hardware Accelerated.**
 
