@@ -8,9 +8,12 @@
 A minimalist, OLED-black video player for Windows 11, built with pure Rust and libmpv.
 No Electron. No WebView. No clutter.
 
-![Platform](https://img.shields.io/badge/Windows-11-000000?style=flat-square)
-![Rust](https://img.shields.io/badge/Rust-native-FF6600?style=flat-square)
-![License](https://img.shields.io/badge/License-GPL--3.0-000000?style=flat-square)
+[![Windows](https://img.shields.io/badge/Windows_11-FF6600?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/batuylmxz/SwiftPlay/releases)
+[![Rust](https://img.shields.io/badge/Rust-FF6600?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org)
+[![libmpv](https://img.shields.io/badge/libmpv-FF6600?style=for-the-badge&logo=mpv&logoColor=white)](https://mpv.io)
+[![License](https://img.shields.io/badge/License-GPL_3.0-FF6600?style=for-the-badge)](https://github.com/batuylmxz/SwiftPlay/blob/HEAD/LICENSE)
+[![Build](https://img.shields.io/github/actions/workflow/status/batuylmxz/SwiftPlay/build.yml?style=for-the-badge&label=Build)](https://github.com/batuylmxz/SwiftPlay/actions)
+[![Downloads](https://img.shields.io/github/downloads/batuylmxz/SwiftPlay/total?style=for-the-badge&color=FF6600&label=Downloads)](https://github.com/batuylmxz/SwiftPlay/releases)
 
 ### [⬇ Download the latest release](../../releases)
 
@@ -65,8 +68,7 @@ Lossless trimming cuts on keyframes, so the start point may shift by a few secon
 | `T` | Always on top |
 
 ## Build it yourself
-
-Fork the repository and run the **build** workflow from the **Actions** tab. It produces both the installer and the portable package. No local tools required.
+Download the setup file from the Releases tab. 
 
 ## Built with
 
