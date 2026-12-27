@@ -1,6 +1,6 @@
 [Setup]
 AppName=SwiftPlay
-AppVersion=0.2.0
+AppVersion=1.2.0
 DefaultDirName={autopf}\SwiftPlay
 PrivilegesRequired=lowest
 ArchitecturesInstallIn64BitMode=x64compatible
