@@ -8,7 +8,7 @@
 A minimalist, OLED-black video player for Windows 11, built with pure Rust and libmpv.
 No Electron. No WebView. No clutter.
 
-[![Windows](https://img.shields.io/badge/Windows_11-FF6600?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/batuylmxz/SwiftPlay/releases)
+[![Windows](https://img.shields.io/badge/Windows-FF6600?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/batuylmxz/SwiftPlay/releases)
 [![Rust](https://img.shields.io/badge/Rust-FF6600?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org)
 [![libmpv](https://img.shields.io/badge/libmpv-FF6600?style=for-the-badge&logo=mpv&logoColor=white)](https://mpv.io)
 [![License](https://img.shields.io/badge/License-GPL_3.0-FF6600?style=for-the-badge)](https://github.com/batuylmxz/SwiftPlay/blob/HEAD/LICENSE)
